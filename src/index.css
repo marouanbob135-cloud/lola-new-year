@@ -1,0 +1,14 @@
+@import "tailwindcss";
+body{margin:0;min-height:100dvh;color:#f1e6d0;font:500 1.15rem/1.5 'Cormorant Garamond',Georgia,serif;
+ background:radial-gradient(ellipse at 50% 110%,#5a3418 0%,transparent 55%),linear-gradient(#0d1020,#1c1210 70%) fixed #1c1210}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.12;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+button{cursor:pointer}button:disabled{cursor:default}
+button:focus-visible{outline:2px solid #d8bd83;outline-offset:4px}
+.btn{border:1px solid #b8975a;border-radius:99px;padding:.6rem 1.5rem;min-height:44px}
+.btn:hover{background:#b8975a33}
+.paper{color:#3a241a;background:radial-gradient(circle at 50% 40%,#f7efdc,#e6d3ac);box-shadow:0 30px 70px #000a,inset 0 0 60px #8a5a2b40}
+.hand{font-family:Caveat,cursive;font-size:1.55rem;line-height:1.45;white-space:pre-line;text-shadow:0 0 1px #3a241a55}
+.dust{position:fixed;width:3px;height:3px;border-radius:9px;background:#f3d28c;box-shadow:0 0 8px #f3d28c;pointer-events:none;animation:float linear infinite}
+@keyframes float{from{transform:translateY(105vh);opacity:0}30%{opacity:.7}to{transform:translate(30px,-5vh);opacity:0}}
+@media(prefers-reduced-motion:reduce){.dust{display:none}}
